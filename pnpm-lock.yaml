@@ -168,7 +168,7 @@ importers:
     dependencies:
       '@ultirequiem/random-number':
         specifier: ^3.0.1
-        version: 3.0.7
+        version: 3.0.8
       '@ultirequiem/six':
         specifier: ^1.0.0
         version: 1.0.0
@@ -535,8 +535,8 @@ packages:
     resolution: {integrity: sha512-6UpwGN+GRJHab+ultfBzfKzUMZL4yaRAWvcpZt/l8ZavFItPL25s+c+NmhkodlvngWmvVcrWMG6/g+aRClQmjg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@ultirequiem/random-number@3.0.7':
-    resolution: {integrity: sha512-ZKUA3Jtdz3cl8YsTPnTBHUu4sdgrxx9ObXBlC7dR9xrqVt6pPFiWdmfkka6fYhtsx2lo+BqsS4aXShJXZ1QcAg==}
+  '@ultirequiem/random-number@3.0.8':
+    resolution: {integrity: sha512-Z5JbGYk3FqOJL7bzBC9LHZRig+SUv3i9SJwwZG+cgoPYdToflamzOWtg9E4OBGZ3IS33YPzJl+nUYwwG8RxGGw==}
     engines: {node: '>=20'}
 
   '@ultirequiem/six@1.0.0':
@@ -1593,7 +1593,7 @@ snapshots:
       '@typescript-eslint/types': 8.76.0
       eslint-visitor-keys: 5.0.1
 
-  '@ultirequiem/random-number@3.0.7': {}
+  '@ultirequiem/random-number@3.0.8': {}
 
   '@ultirequiem/six@1.0.0': {}
 
