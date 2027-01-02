@@ -38,7 +38,7 @@ see the [tags](https://github.com/UltiRequiem/six/tags).
 
 ## Authors
 
-[Eliaz Bobadilla (a.k.a UltiRequiem)](https://ultirequiem.com) - Creator and
+[Eliaz Bobadilla (a.k.a UltiRequiem)](https://ultirequiem.xyz) - Creator and
 Maintainer 💪
 
 See also the full list of
